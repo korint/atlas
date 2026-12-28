@@ -4,7 +4,7 @@
 
 Noo Atlas is being developed as a standalone tool for exploring geographic and planetary data, and as a foundation for spatial visualization within [Noopedia](https://noopedia.org/).
 
-**Project website:** [nooatlas.org/](https://nooatlas.org/)
+**Project website:** [nooatlas.org](https://nooatlas.org/)
 
 **Project promo:** [koralex.com/atlas/](https://koralex.com/atlas/)
 
