@@ -14,7 +14,7 @@ Noo Atlas is being developed as a standalone tool for exploring geographic and p
 
 App preview is ready to download in release section.
 
-The source code is not public yet. **It will be published in this repository as soon as the project's core functional goals have been achieved.**
+The source code is not public yet because it is insanely difficult to maintain, and AI isn’t helping in some areas: it forgets updates and signing keys, makes thousands of copies, and floods data storage with identical copies of the software. I’m struggling with all this disarray. **It will be published in this repository as soon as the project's core functional goals have been achieved.**
 
 The aim is to release a coherent, usable foundation rather than an unfinished prototype. No release date has been announced.
 
